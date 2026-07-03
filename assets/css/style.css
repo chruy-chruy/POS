@@ -1,0 +1,350 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost&display=swap");
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Lato", sans-serif;
+  display: flex;
+  overflow-x: hidden;
+}
+
+body,
+html {
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+main {
+  margin-left: 250px;
+  margin-top: 70px;
+  padding: 30px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none !important;
+}
+
+.button__primary {
+  background: var(--primary-color) !important;
+  color: #fefefe !important;
+}
+
+.login__form {
+  border: solid 1px #dbdbdb;
+  padding: 35px 40px;
+  border-radius: 15px;
+  background: #fdfdfd;
+  width: 450px;
+  box-shadow: 5px 5px 10px var(--primary-color);
+  /* box-shadow: 0px 1px 20px rgba(153, 153, 153, 0.514); */
+}
+.login__logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+.login__input {
+  padding: 9px 12px !important;
+  border: none;
+}
+.login__button {
+  background: var(--primary-color) !important;
+  color: #fefefe !important;
+}
+
+.header {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: bold;
+  position: fixed;
+  background: var(--primary-color);
+  top: 0;
+  right: 0;
+  width: calc(100% - 250px);
+  padding: 0 30px;
+  height: 60px;
+  box-shadow: 0px 1px 20px rgba(153, 153, 153, 0.514);
+  z-index: 1;
+}
+
+#datetime {
+  color: var(--primary-color);
+  font-size: 25px;
+  font-weight: bolder;
+}
+
+.nav {
+  width: 250px;
+  height: 100%;
+  position: fixed;
+  z-index: 2;
+}
+.nav__list {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 14px;
+  width: 100%;
+  height: 100%;
+  background: var(--secondary-color);
+  /* box-shadow: 5px 5px 15px rgba(255, 255, 255, 0.973); */
+}
+.nav__logo {
+  margin-bottom: 11px !important;
+  /* padding: 11px 11px; */
+  /* display: flex; */
+  align-items: center;
+  gap: 7px;
+}
+
+.logo_navbar {
+  width: 100px; /* fixed width */
+  height: 100px; /* fixed height */
+}
+.nav__logo span {
+  font-weight: 600;
+  font-size: 20px;
+  font-family: "Bebas Neue", sans-serif;
+  color: #fefefe !important;
+}
+.nav__logo:hover {
+  background: transparent !important;
+}
+.nav__link {
+  width: 100%;
+  margin-bottom: 3px;
+  border-radius: 5px;
+}
+.nav__link:hover {
+  background: var(--primary-color);
+}
+.nav__link:hover span,
+.nav__link:hover i {
+  color: #fefefe;
+}
+.nav__link a {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+}
+.nav__link a i {
+  font-size: 22px;
+  margin-right: 8px;
+}
+.nav__link a span,
+.nav__link a i {
+  color: rgba(254, 254, 254, 0.87);
+}
+.nav__link.nav__user {
+  color: #fefefe;
+  background: rgba(6, 99, 37, 0.08);
+  font-size: 13px;
+  border-radius: 0;
+}
+.nav__link.nav__user span {
+  font-weight: 500;
+}
+.nav__active {
+  background: var(--primary-color);
+}
+.nav__active:hover {
+  background: var(--primary-color) !important;
+}
+.nav__active span,
+.nav__active i {
+  color: #fefefe !important;
+}
+
+.nav__link span {
+  font-weight: bold;
+}
+
+.card-header,
+.card-footer {
+  background: white !important;
+}
+
+.dropdown-item:active {
+  background: #e9ecef !important;
+}
+
+th {
+  white-space: nowrap;
+}
+
+.error-msg {
+  font-size: 12px;
+  color: #ff5b5b;
+}
+
+.dashboard__card {
+  color: #575757;
+  text-align: center;
+}
+.dashboard__card-title {
+  font-size: 14.5px;
+  white-space: nowrap;
+} /*# sourceMappingURL=style.css.map */
+
+/* The Modal (background) */
+.products {
+  border: none;
+  color: rgb(15, 10, 10);
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1vw;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+.button1 {
+  background-color: #ffffff7c;
+  color: black;
+  border: 3px solid var(--primary-color);
+  box-shadow: 5px 5px 5px var(--primary-color);
+  text-align: center;
+  height: 15vh;
+  width: 20vh;
+  font-size: 2vh;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  border-radius: 8px;
+}
+
+.button1:hover {
+  background-color: #31caf0;
+  /* font-size: 13px; */
+  color: rgb(5, 5, 5);
+  /* height: 18vh; */
+  /* width: 20vh; */
+  overflow: visible;
+  /* border: 3px groove #4f9645; */
+}
+
+.products_list {
+  /* font-size: 100%; */
+  font-weight: bold;
+  font-family: Poppins, sans-serif;
+  text-align: center;
+}
+
+.close {
+  transform: translate(0%, -50%);
+  cursor: pointer;
+  border: 0px;
+  background-color: transparent;
+  color: #c10000;
+  font-size: 20px;
+  float: right;
+}
+
+.modal-input {
+  border: none;
+  border-bottom: 2px solid var(--primary-color);
+  outline: none;
+}
+/* print btn */
+.gg-printer {
+  background:
+    linear-gradient(to left, currentColor 5px, transparent 0) no-repeat 0
+      10px/6px 2px,
+    linear-gradient(to left, currentColor 5px, transparent 0) no-repeat 14px
+      10px/6px 2px,
+    linear-gradient(to left, currentColor 5px, transparent 0) no-repeat 4px
+      4px/2px 2px;
+  box-sizing: border-box;
+  position: relative;
+  display: block;
+  transform: scale(var(--ggs, 1));
+  width: 24px;
+  height: 14px;
+  border: 2px solid transparent;
+  border-bottom: 0;
+  box-shadow:
+    inset 0 2px 0,
+    inset 2px 2px 0,
+    inset -2px 2px 0,
+    inset -2px 2px 0;
+}
+
+.gg-printer::after,
+.gg-printer::before {
+  content: "";
+  display: block;
+  box-sizing: border-box;
+  position: absolute;
+  width: 12px;
+  border: 2px solid;
+  left: 4px;
+}
+
+.gg-printer::before {
+  height: 6px;
+  top: -4px;
+}
+
+.gg-printer::after {
+  height: 8px;
+  top: 8px;
+}
+
+/* print */
+
+/* date picker */
+input[type="date"] {
+  background-color: var(--primary-color);
+  padding: 8px;
+  /* transform: translate(-50%,-50%); */
+  font-family: "Roboto Mono", monospace;
+  color: #ffffff;
+  font-size: 14px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+}
+::-webkit-calendar-picker-indicator {
+  background-color: #ffffff;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+/* date picker */
+
+.searchp {
+  float: right;
+  padding: 5px;
+  border-radius: 10px;
+  border: 1px solid var(--primary-color);
+  outline: none;
+}
+.searchp:hover {
+  background-color: #79e29931;
+}
+.alert-boxs {
+  padding: 12px;
+  margin: 10px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  text-align: center;
+}
+.success_alert {
+  color: #ffffff;
+  background-color: var(--primary-color);
+  border-color: #d6e9c6;
+  display: block;
+  position: absolute;
+  top: 75px;
+  right: 20px;
+  width: 210px;
+  border-radius: 30px 30px 0px 30px;
+}
+
+.card_pos {
+  border: 1px solid var(--primary-color);
+}
